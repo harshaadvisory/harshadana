@@ -1373,3 +1373,6 @@ section { padding: 6rem 0; }
   .case-grid-compact { grid-template-columns: 1fr; }
   .case-year-head h2 { font-size: 1.6rem; }
 }
+
+/* Tautan ke situs utama di footer */
+.footer p a[href^="https://harshaadvisory.com"] { text-decoration: underline; text-underline-offset: 2px; }
