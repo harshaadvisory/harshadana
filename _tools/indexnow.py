@@ -21,7 +21,7 @@ KEY = "7412e9c396d86bd6c14e7bbc8303574c"
 
 def main():
     urls = re.findall(r"<loc>(.*?)</loc>", (ROOT / "sitemap.xml").read_text(encoding="utf-8"))
-    body = json.dumps({"host": HOST, "key": KEY, "keyLocation": f"https://{HOST}/7412e9c396d86bd6c14e7bbc8303574c.txt",
+    body = json.dumps({"host": HOST, "key": KEY, "keyLocation": f"https://{HOST}/{KEY}.txt",
                        "urlList": urls}).encode()
     req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
                                  headers={"Content-Type": "application/json; charset=utf-8"})
